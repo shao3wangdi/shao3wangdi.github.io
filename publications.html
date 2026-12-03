@@ -338,6 +338,21 @@ We study the problem of privacy audit in one run and show that our method achiev
                                 </li>
      </br> 
 
+                      <li><b style="color:#0000E3">[<i>AAAI'27</i>]</b> <b><i>	
+One Teacher, Many Views: Reducing Reference Sensitivity in On-Policy Self-Distillation
+                                </i> <a href="papers/AAAI27.pdf"><img src="pdf_icon.gif" class="smallpadleft"/></a> [<a href=" ">Link</a>] Abstract<a href="#AAAI27" id="190_arrows" class="arrows" onclick="expand_collapse('190');">&#9660</a>
+                                <div id="190" style="display:none;"><p>
+On-policy self-distillation (OPSD) improves reasoning by training a model on its own trajectories with dense token-level supervision from a privileged copy conditioned on a reference solution. Existing methods typically use a single teacher distribution conditioned on the complete reference. We identify a limitation of this formulation: a reference is only one realization of the reasoning process. Although it provides evidence about the answer, it also encodes an ordering, phrasing, and solution path. Full-reference conditioning can therefore produce correct targets that depend excessively on information unavailable to the student at inference. We show that replacing one valid reference with another, while holding the problem and student state fixed, can substantially alter the teacher distribution, a phenomenon we call reference-induced target instability. To address this instability, we introduce Monte Carlo Privileged Distillation (MCPD), which models privileged context as a distribution over partial reference views and distills the marginal teacher distribution. MCPD evaluates the teacher under multiple views and averages the resulting next-token distributions. We show that this probability-space average is the exact target induced by minimizing expected teacher-to-student KL divergence over privileged views. Across mathematical and scientific reasoning benchmarks, we show that MCPD produces more reference-consistent supervision and consistently improves over full-reference OPSD.
+   </p></div> </br> 
+                Khouloud Saadi, <u><strong>Di Wang</strong></u> </br> 
+              AAAI Conference on Artificial Intelligence
+                                 </b>
+
+                                </li>
+     </br> 
+
+
+
 
                                 <h2><i>2026</i></h2>
                                 <h4><i>Conference Papers</i></h4>
@@ -909,7 +924,7 @@ This gap motivates our subsequent theoretical investigations, which provide impr
                                 </i> <a href="papers/ICSE2026_MU.pdf"><img src="pdf_icon.gif" class="smallpadleft"/></a> [<a href=" ">Link</a>] Abstract<a href="#ICSE2026_MU" id="122_arrows" class="arrows" onclick="expand_collapse('122');">&#9660</a>
                                 <div id="122" style="display:none;"><p>While Code Language Models (CLMs) have demonstrated superior performance in software engineering tasks such as code generation and code summarization, recent empirical studies reveal a critical privacy vulnerability: these models exhibit unintended memorization of sensitive training data, enabling verbatim reproduction of confidential information when specifically prompted. To address this issue, several approaches, including dataset deduplication and differential privacy augmentation, have been proposed. However, these methods require full-model retraining for deployed CLMs, which incurs substantial computational costs. In this paper, we aim to answer the following research question: Can sensitive information memorized by CLMs be erased effectively and efficiently? We conduct a pioneering investigation into erasing sensitive memorization in CLMs through machine unlearning—a post hoc modification approach that removes specific information from trained models without requiring full retraining. Specifically, we first quantify the memorization risks of sensitive data within CLM training datasets and curate a high-risk dataset of 50,000 sensitive memorization samples by identifying and selecting vulnerable elements as unlearning targets. We investigate two widely-used gradient ascent-based unlearning approaches: the vanilla method and the constraint-based method, and introduce an advanced variant, termed CodeEraser, which selectively unlearns sensitive memorization elements in code while preserving the structural integrity and functional correctness of the surrounding code. Extensive experiments on three families of CLMs, i.e., CodeParrot, CodeGen-Mono and Qwen2.5-Coder, validate the effectiveness and efficiency of CodeEraser in erasing targeted sensitive memorization while maintaining model utility.
                                 </p></div> </br> 
-                             Zhaoyang Chu, Yao Wan, Zhikun Zhang,  <u><strong>Di Wang</strong></u> , Zhou Yang, Hongyu Zhang, Pan Zhou, Xuanhua Shi, Hai Jin, David Lo.            </br>
+                             Zhaoyang Chu, Yao Wan, Zhikun Zhang,  <u><strong>Di Wang</strong></u>, Zhou Yang, Hongyu Zhang, Pan Zhou, Xuanhua Shi, Hai Jin, David Lo.            </br>
                              International Conference on Software Engineering
                                  </b>
                                 </li>
@@ -951,8 +966,8 @@ AAPM: Adversarial Anomaly Perception Model for Anomalous Nodes Detection in Dyna
                                 </i> <a href="papers/TMLR26_code.pdf"><img src="pdf_icon.gif" class="smallpadleft"/></a> [<a href=" ">Link</a>] Abstract<a href="#TMLR26" id="186_arrows" class="arrows" onclick="expand_collapse('186');">&#9660</a>
                                 <div id="186" style="display:none;"><p>
 Large Language Models (LLMs) increasingly exhibit strong reasoning abilities, often attributed to their capacity to generate chain-of-thought-style intermediate reasoning. Recent work suggests that exposure to code can further enhance these skills, but existing studies largely treat code as a generic training signal, leaving open the question of which properties of code actually contribute to improved reasoning. To address this gap, we study the structural complexity of code, which captures control flow and compositional structure that may shape how models internalise multi-step reasoning during fine-tuning. We examine two complementary settings: solution-driven complexity, where structural complexity varies across multiple solutions to the same problem, and problem-driven complexity, where structural complexity reflects variation in the underlying tasks. Using cyclomatic complexity and logical lines of code to construct controlled fine-tuning datasets, we evaluate a range of open-weight LLMs on diverse reasoning benchmarks. Our findings show that although code can improve reasoning, its usefulness is substantially shaped by structural properties. The relationship is non-uniform, model-dependent, and strongly task-dependent: mixed-complexity training is not consistently superior, but neither does restricting complexity provide a systematic advantage. Together, these results motivate a data-centric view of code for reasoning, in which structural distribution and model fit matter alongside scale and diversity. </p> </div> </br> 
-                          Lukas Twist, Shu Yang, Hanqi Yan, Jingzhi Gong, <u><strong>Di Wang</strong></u> Helen Yannakoudakis, Jie M. Zhang</br> 
-                Revision, Transactions on Machine Learning Research 
+                          Lukas Twist, Shu Yang, Hanqi Yan, Jingzhi Gong, <u><strong>Di Wang</strong></u>, Helen Yannakoudakis, Jie M. Zhang</br> 
+           Transactions on Machine Learning Research 
                                  </b>
 
                                 </li>
