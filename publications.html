@@ -338,6 +338,20 @@ We study the problem of privacy audit in one run and show that our method achiev
                                 </li>
      </br> 
 
+                      <li><b style="color:#0000E3">[<i>ICLR'27</i>]</b> <b><i>	
+TRACE: Trajectory Return Attribution and Contrastive Erasure for Multi-Turn Safety 
+                                </i> <a href="papers/ICLR27.pdf"><img src="pdf_icon.gif" class="smallpadleft"/></a> [<a href=" ">Link</a>] Abstract<a href="#ICLR27" id="191_arrows" class="arrows" onclick="expand_collapse('191');">&#9660</a>
+                                <div id="191" style="display:none;"><p>
+On-policy self-distillation (OPSD) improves reasoning by training a model on its own trajectories with dense token-level supervision from a privileged copy conditioned on a reference solution. Existing methods typically use a single teacher distribution conditioned on the complete reference. We identify a limitation of this formulation: a reference is only one realization of the reasoning process. Although it provides evidence about the answer, it also encodes an ordering, phrasing, and solution path. Full-reference conditioning can therefore produce correct targets that depend excessively on information unavailable to the student at inference. We show that replacing one valid reference with another, while holding the problem and student state fixed, can substantially alter the teacher distribution, a phenomenon we call reference-induced target instability. To address this instability, we introduce Monte Carlo Privileged Distillation (MCPD), which models privileged context as a distribution over partial reference views and distills the marginal teacher distribution. MCPD evaluates the teacher under multiple views and averages the resulting next-token distributions. We show that this probability-space average is the exact target induced by minimizing expected teacher-to-student KL divergence over privileged views. Across mathematical and scientific reasoning benchmarks, we show that MCPD produces more reference-consistent supervision and consistently improves over full-reference OPSD.
+   </p></div> </br> 
+               Fengpeng Li, Kemou Li, Qizhou Wang, Haiwei Wu, Jiantao Zhou, <u><strong>Di Wang</strong></u> </br> 
+              AAAI Conference on Artificial Intelligence
+                                 </b>
+
+                                </li>
+     </br> 
+
+
                       <li><b style="color:#0000E3">[<i>AAAI'27</i>]</b> <b><i>	
 One Teacher, Many Views: Reducing Reference Sensitivity in On-Policy Self-Distillation
                                 </i> <a href="papers/AAAI27.pdf"><img src="pdf_icon.gif" class="smallpadleft"/></a> [<a href=" ">Link</a>] Abstract<a href="#AAAI27" id="190_arrows" class="arrows" onclick="expand_collapse('190');">&#9660</a>
